@@ -11,6 +11,7 @@ This AWS Lambda function automatically identifies and deletes stale EBS snapshot
 - Detailed CloudWatch logging
 
 ## How It Works
+<img width="1024" height="1536" alt="1ba9f86b-a5ba-4c3c-9ff2-ebfec72a400e" src="https://github.com/user-attachments/assets/de58699c-7912-47cc-987a-b6b4473081db" />
 
 The Lambda function:
 1. Fetches all EBS snapshots owned by the account
@@ -188,5 +189,6 @@ Common issues and solutions:
 MIT License - Feel free to use and modify as needed.
 
 ## Author
+
 
 Created: November 6, 2025
