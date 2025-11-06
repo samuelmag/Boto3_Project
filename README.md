@@ -30,35 +30,25 @@ The Lambda function:
 
 ## Required IAM Permissions
 
-The Lambda function needs these permissions:
+⏲️ Lambda Configuration
 
-```json
-{
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Effect": "Allow",
-            "Action": [
-                "ec2:DescribeSnapshots",
-                "ec2:DescribeVolumes",
-                "ec2:DescribeInstances",
-                "ec2:DeleteSnapshot"
-            ],
-            "Resource": "*"
-        },
-        {
-            "Effect": "Allow",
-            "Action": [
-                "logs:CreateLogGroup",
-                "logs:CreateLogStream",
-                "logs:PutLogEvents"
-            ],
-            "Resource": "arn:aws:logs:*:*:*"
-        }
-    ]
-}
-```
+When editing your Lambda, increase the timeout and assign proper IAM role permissions.
 
+Example configuration in the AWS Console:
+
+Recommended settings:
+
+Timeout: 10 seconds or higher
+
+Role Permissions:
+
+ec2:DescribeSnapshots
+
+ec2:DeleteSnapshot
+
+ec2:DescribeVolumes
+
+ec2:DescribeInstances
 ## Configuration
 
 The function uses these environment variables:
@@ -192,3 +182,4 @@ MIT License - Feel free to use and modify as needed.
 
 
 Created: November 6, 2025
+
